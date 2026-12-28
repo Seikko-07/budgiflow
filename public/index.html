@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>%WEB_TITLE%</title>
+    <style>
+      html, body { height: 100%; }
+      html, body { overflow: hidden; }
+      body { margin: 0; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* On a computer, show the app at phone size. The transform keeps pop-up screens inside the phone. */
+      @media (min-width: 600px) {
+        html { background: #e5d8bd; }
+        body {
+          width: 390px; height: min(844px, calc(100% - 40px)); margin: 20px auto;
+          border-radius: 36px; box-shadow: 0 0 0 10px #26332e; transform: translateZ(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Turn on JavaScript to see the preview.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
